@@ -1,0 +1,11 @@
+Welcome to the bitcoin-PinkDiamondBTC wiki!
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQC1XYWXXF8r/NQDMTQDLbF96qKKfgixLrtiMl+v/VG6osufIjQv5bCBGYFAiFOyMP2cJ8ZWFwnIf3H/Nr9gkYR6n/FZ/V54Tj7mW5bET0ACwR3ACfjQ1yF5x2yQrwm2zcYhiuYPd4OL8025pNI4VFmvi1M/jHyzmT1dL6XHpl4cIaf1bfOFh8/7iiUKaQPnxjqsaSQeHRJWjF2bypKTrGQNGT58157tQa8AAqkzQ7AxRlWEeU4uDhAGa4B/bFXS/s6khR8QSSMl3SiZNLWS6qPFbrwItACnCcExpvqSWSDpf59KOivRqri7iYz+iTkJmBuqzAOz9g2aWZlLZhWj3tLcFVTGxUumE6RIywSvFJbliPbIjY042ZtE1E26J9wGmsnTPlRbqPW5VJCwR1CZwOyXfoBVW5Jq+eKvKEX9tbqpwY9kBJZtljf9uYP6kC6AAV9HWe+yZRVuXaF1eGXXJz8g2+FfgfKNkbQ2jN9rdOmmpJPVj9S7IC1vBbGgQVZ2Tl8havv4IwIpVdlqq1BU1MaFNp0hZ3qGUr/zT6gCPNrS/yhPZQGceUSsq0yIxp3RkEnOIJcnGpijpkTzRu8t/EoglOB6GQ9t6zWTZvo7MJbq7XBKZDlrR1xofsuzURBl6gPgByN5dpv/Q2qfRm5YCq1ezhwpHaMJxOfxANYyR3UVvQ=010000030x2CC9c8e1853d33aF7E8657539Da8dE429e06B7F2010000030x2CC9c8e1853d33aF7E8657539Da8dE429e06B7F2/99979336947c7aaea59489ce1d1fffc98eaa500c/home/<user>/.bitcoin/wallets| Linux            | `/home/<user>/.bitcoin/wallets`      >
+| Windows          | `C:\Users\<user>\AppData\Roaming\Bitc>
+| macOS            | `/Users/<user>/Library/Application Su>000003.PinkDiamondBTC0x2CC9c8e1853d33aF7E8657539Da8dE429e06
+000003.PinkDiamondBTC0x2CC9c8e1853d33aF7E8657539Da8dE429e06B7F2
+000003.log
+CURRENT
+LOCK
+MANIFEST-0000020x2CC9c8e1853d33aF7E8657539Da8dE429e06',MANIFEST-000002/data/data/com.termux/files/home/.bitcoin/blocks/index-reindex-chainstatebitcoin-cli restorewallet "restored-wallet" /home/node01/data/data/com.termux/files/home/.bitcoin/.cookie`getwalletinfo`"restored-wallet"bitcoin-cli restorewallet "restored-wallet" /home/node01>~/.../bitcoin-PinkDiamondBTC/docbitcoin-cli -rpcwallet="wallet-01" backupwallet /home/no>bitcoin-cli -rpcwallet0x2CC9c8e1853d33aF7E8657539Da8dE429e06B7F2/tb1qw5 Ulieme21...-rpcwallet="bitcoin-cli0x2CC9c8e1853d33aF7E8657539Da8dE429e06B7F2/tb1qw5bitcoin-cli -rpcwallet="wallet-01" walletpassphrase "passendtoaddress "tb1qw5bitcoin-cli -rpcwallet="wallet-01" sendtoaddress "tb1qw5127.0.0.1:83321/99979336947c7aaea59489ce1d1fffc98eaa500c
+1/a87535798ee9b616e20cf8752a836711b7495d3a1/99979336947c7aaea59489ce1d1fffc98eaa500c'
+!
